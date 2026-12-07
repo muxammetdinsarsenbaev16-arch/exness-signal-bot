@@ -1,2 +1,5 @@
 requests
 anthropic
+mt5linux
+rpyc
+numpy
